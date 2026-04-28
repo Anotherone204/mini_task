@@ -1,0 +1,177 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #000;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+
+canvas#stars {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+
+header {
+  position: fixed;
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}
+
+
+header h1 {
+  color: #9f7aea;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  position: absolute;
+  left: 20px;
+}
+
+
+h1 {
+  color: #9f7aea;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+
+h2 {
+  color: #4facfe;
+  font-size: 2.2rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+
+nav a {
+  color: #ddd;
+  margin-right: 90px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover { color: #9f7aea; }
+
+
+section {
+  min-height: 100vh;
+  padding: 120px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+
+.hero {
+  background: radial-gradient(circle at center, rgba(159,122,234,0.2), transparent);
+}
+
+
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+
+.hero button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(45deg, #9f7aea, #6b46c1);
+  color: #fff;
+  cursor: pointer;
+  margin-top: 30px;
+}
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 1000px;
+}
+
+
+.card {
+  padding: 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+  border: 2px solid transparent;
+}
+
+
+.card:nth-child(1) {
+  background: linear-gradient(135deg, rgba(159,122,234,0.3), rgba(107,70,193,0.3));
+  border-color: #9f7aea;
+}
+
+
+.card:nth-child(2) {
+  background: linear-gradient(135deg, rgba(79,172,254,0.3), rgba(59,130,246,0.3));
+  border-color: #4facfe;
+}
+
+
+.card:nth-child(3) {
+  background: linear-gradient(135deg, rgba(236,72,153,0.3), rgba(168,85,247,0.3));
+  border-color: #ec4899;
+}
+
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+
+.scroll-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  border-radius: 50%;
+  border: none;
+  background: #9f7aea;
+  color: white;
+  cursor: pointer;
+  display: none;
+}
+
+
+/* Animations */
+.fade {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1s ease;
+  
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
